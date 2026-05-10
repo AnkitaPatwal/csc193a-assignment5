@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Fancify My Text</title>
+    <script src="fancifymytext.js"></script>
+  </head>
+  <body>
+    <h1>Fancify My Text ^_^ </h1>
+
+    <fieldset>
+      <legend>Text</legend>
+      <textarea id="textbox" rows="4" cols="30"></textarea>
+    </fieldset>
+
+    <fieldset>
+        <legend>Fancify</legend>
+        <label><input type="radio" name="style" id="fancy" onchange="onStyleChange()" /> FancyShmancy</label>
+        <label><input type="radio" name="style" id="boring" onchange="onStyleChange()" /> BoringBetty</label>
+        <br>
+        <button type="button" onclick="makeBigger()">Bigger!</button>
+        <button type="button" onclick="moo()">Moo</button>
+      </fieldset>
+
+  </body>
+</html>
